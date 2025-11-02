@@ -1,0 +1,21 @@
+# Django Core
+Django==4.2.7
+djangorestframework==3.14.0
+
+# Database
+psycopg2-binary==2.9.9
+
+# Environment Management
+python-decouple==3.8
+
+# HTTP Requests
+requests==2.31.0
+
+# CORS Headers
+django-cors-headers==4.3.1
+
+# API Documentation
+drf-yasg==1.21.7
+
+# Utilities
+python-dateutil==2.8.2
